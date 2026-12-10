@@ -1,11 +1,11 @@
-# AI Hero Python SDK
+# AI HERO
 
-## Installation
+The AI HERO Python SDK, for calling the AI Hero API from Python.
 
-Install AI Hero using pip:
+Download it at [aihero.studio/download](https://aihero.studio/download), or install it with pip:
 
 ```bash
-pip install aihero==0.4
+pip install aihero
 ```
 
 ## How to use it
@@ -13,7 +13,7 @@ pip install aihero==0.4
 In a folder for your project, create a file `.env` containing the following API Keys:
 
 ```
-AI_HERO_PROJECT_ID=<Project ID from your project the AI Hero Website>
+AI_HERO_PROJECT_ID=<Project ID from your project on the AI Hero website>
 AI_HERO_API_KEY=<API Key for the project>
 ```
 
@@ -21,7 +21,4 @@ AI_HERO_API_KEY=<API Key for the project>
 
 Check out the examples in the [examples](examples/) directory.
 
-There's more coming soon!
-
-- We're building a notebook for Retrieval Augmented Generation.
-- Hit us up if you'd like a custom demo at `team@aihero.studio`.
+Questions: `team@aihero.studio`.
